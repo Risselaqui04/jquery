@@ -1,0 +1,88 @@
+/* General body style */
+body {
+  font-family: Arial, sans-serif;
+  background: url(pic.jpg) no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+h2 {
+  color: rgb(218, 210, 210);
+}
+
+/* Container form */
+.form-container {
+  background: rgba(29, 29, 29, 0.5); 
+  padding: 20px 0px;
+  border-radius: 10px;
+  backdrop-filter: blur(10px);  
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  width: 300px;
+  text-align: center;
+}
+
+/* Input fields */
+.form-container input {
+  width: 80%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #9b8282;
+  border-radius: 15px;
+  box-sizing: border-box;
+}
+
+/* Password wrapper */
+.password-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 80%;
+}
+
+.password-wrapper input {
+  width: 100%;
+  padding-right: 35px; /* space for eye icon */
+}
+
+.password-wrapper i {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ccc;
+  cursor: pointer;
+}
+
+/* Login button */
+.form-container button {
+  width: 40%;
+  padding: 10px;
+  background: #3f34df;
+  border: none;
+  color: rgb(235, 216, 216);
+  font-size: 16px;
+  border-radius: 15px;
+}
+
+.form-container button:hover {
+  background: #1b1d0a;
+}
+
+/* Links section */
+.links {
+  color: white;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.links a {
+  text-decoration: none;
+  color: #3688e0;
+}
+
+.links a:hover {
+  text-decoration: underline;
+}

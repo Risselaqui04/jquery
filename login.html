@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="design.css">
+
+  <!-- jQuery & Validation Plugin -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery-validation@1.19.5/dist/jquery.validate.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <!-- Font Awesome (for eye icon) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="form-container">
+    <form id="loginForm">
+      <h2>Login</h2>
+
+      <input type="text" name="username" id="username" placeholder="Username" required>
+
+      <div class="password-wrapper" style="position: relative;">
+        <input type="password" name="password" id="password" placeholder="Password" required style="padding-right: 30px;">
+        <i id="password-toggle" class="fa-solid fa-eye" style="position:absolute; right:10px; top:50%; transform:translateY(-50%); cursor:pointer;"></i>
+      </div>
+
+      <button type="submit">Login</button>
+
+      <div class="links">
+        <p><a href="forgot-password.html">Forgot Password?</a></p>
+        <p>Don’t have an account? <a href="register.html">Register</a></p>
+      </div>
+    </form>
+
+    <!-- Error Message -->
+    <p id="login-error" style="color:red; display:none;">Invalid username or password!</p>
+  </div>
+
+  <script>
+  $(document).ready(function(){
+
+    // 🔹 Password toggle
+    $('#password-toggle').click(function() {
+      const passwordInput = $('#password');
+      const type = passwordInput.attr('type') === 'password' ? 'text' : 'password';
+      passwordInput.attr('type', type);
+      $(this).toggleClass('fa-eye fa-eye-slash');
+    });
+
+    // 🔹 jQuery Validation
+    $("#loginForm").validate({
+      rules: {
+        username: { required: true },
+        password: { required: true }
+      },
+      messages: {
+        username: "Please enter your username",
+        password: "Please enter your password"
+      },
+      submitHandler: function(form, event) {
+        event.preventDefault(); //  stop page reload
+
+        let user = $("#username").val();
+        let pass = $("#password").val();
+
+        if(user === "admin" && pass === "12345"){
+          Swal.fire({
+            title: "Login Successful!",
+            text: "Welcome back, " + user + "!",
+            icon: "success",
+            confirmButtonText: "Go to Homepage"
+          }).then((result) => {
+            if (result.isConfirmed) {
+              window.location.href = "Homepage1.html";
+            }
+          });
+        } else {
+          Swal.fire({
+            title: "Login Failed",
+            text: "Invalid username or password!",
+            icon: "error",
+            confirmButtonText: "Try Again"
+          });
+        }
+      }
+    });
+
+  });
+</script>
+
+
+</body>
+</html>

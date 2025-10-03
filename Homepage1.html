@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Landing Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  </head>
+  <body background="pic.jpg"> 
+
+    <nav class="navbar navbar-expand-lg bg-transparent " style= "width:100%;" >
+
+  <div class="container" style="justify-content: center;">
+   
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="justify-content: center;">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="#">Home</a>
+        </li>
+         <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-light" href="#menu" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+           Menu
+          </a>
+             <ul class="dropdown-menu border border-white bg-white">
+                <li><a class="dropdown-item text-dark" href="#appetizer">Appetizer</a></li>
+                <li><a class="dropdown-item text-dark" href="#maincourse">Main Course</a></li>
+                <li><a class="dropdown-item text-dark" href="#dessert">Dessert</a></li>
+                <li><a class="dropdown-item text-dark" href="#drinks">Drinks</a></li>
+            </ul>
+        </li>
+        <li class="nav-item">
+            <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="#about">About us</a>
+        </li>
+        <li class="nav-item">
+            <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="#">Reviews</a>
+        </li>
+    
+       
+      </ul>
+        <form class="d-flex" role="search">
+            <input class="form-control me-2 bg-transparent text-white" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-light" type="submit">
+             <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </form>
+    </div>
+  </div>
+</nav>
+
+    <section class="text-center text-white d-flex align-items-center justify-content-center"
+         style="height: 100vh;" >
+        <div >
+        <h1 class="display-4 fw-bold">Where every bite tells a story,</h1>
+        <p class="lead">and every meal becomes a memory to savor.</p>
+        <a href="#menu" class="btn btn-light btn-lg mt-3">View Menu</a>
+        <a href="#reservation" class="btn btn-light btn-lg mt-3">Book Reservation</a>
+        </div>
+    </section>
+
+    <section id="menu" class="py-5 text-white" style="background-color: rgba(0,0,0,0.7);">
+  <div class="container">
+    <h2 class="text-center">Our Menu</h2>
+    <div class="row">
+
+      <div id="appetizer" class="col-md-3 mb-3">
+        <div class="p-3 text-light rounded" style="background-color: rgba(218, 169, 9, 0.7);">
+          <h5>Appetizers</h5>
+          <p>Spring Rolls, Garlic Bread, Soup</p>
+        </div>
+      </div>
+
+      <div id="maincourse" class="col-md-3 mb-3">
+        <div class="p-3  text-light rounded" style="background-color: rgba(218, 169, 9, 0.7);">
+          <h5>Main Course</h5>
+          <p>Grilled Chicken, Pasta, Steak</p>
+        </div>
+      </div>
+
+      <div id="dessert" class="col-md-3 mb-3">
+        <div class="p-3 text-light rounded" style="background-color: rgba(218, 169, 9, 0.7);">
+          <h5>Desserts</h5>
+          <p>Cake, Ice Cream, Pudding</p>
+        </div>
+      </div>
+
+      <div id="drinks" class="col-md-3 mb-3">
+        <div class="p-3  text-light rounded" style="background-color: rgba(218, 169, 9, 0.7);">
+          <h5>Drinks</h5>
+          <p>Coffee, Juice, Mocktails</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+    </section>
+n
+
+   <section id="about" class="py-5 text-light" style="background-color: rgba(0, 0, 0, 0.911);">
+  <div class="container">
+    <h2 class="text-center mb-4">About Us</h2>
+    
+    <p class="lead text-center">
+      Welcome to <strong>Silat Restaurant</strong>, your dining escape in the heart of Tagaytay. 
+      We take pride in serving freshly prepared Filipino and international dishes, crafted to satisfy every craving. 
+      With the cool breeze and breathtaking views of Tagaytay, we offer a cozy and memorable experience for families, friends, and couples.
+    </p>
+
+    <div class="row mt-5">
+      <div class="col-md-6">
+        <h4>Our Mission</h4>
+        <p>
+          To serve quality food and create a warm dining atmosphere where people can share meaningful moments together.
+        </p>
+      </div>
+      <div class="col-md-6">
+        <h4>Our Vision</h4>
+        <p>
+          To be the top dining destination in Tagaytay, known for great food, excellent service, and unforgettable experiences.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-5 text-center">
+      <h4>Awards & Recognition</h4>
+      <p>
+        Recognized for excellence in dining and service, celebrated as one of the must-visit restaurants in the region.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<footer class="text-white text-center py-3" style="background-color: rgba(255, 158, 2, 0.781);">
+  <div class="container">
+    <p class="mb-0">&copy; 2025 Your Restaurant. All rights reserved.</p>
+  </div>
+</footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
